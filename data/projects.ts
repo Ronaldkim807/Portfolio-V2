@@ -31,7 +31,7 @@ export const projects: Project[] = [
       'Role-based dashboards (users, organizers, admins)',
       'OpenAI-powered chatbot for support'
     ],
-    github: 'https://github.com/Ronaldkim807/nairobi-lb',
+    github: 'https://github.com/Ronaldkim807',
     live: 'https://nairobi-lb.vercel.app',
     image: '/projects/nairobi-lb/dashboard.png',
     alt: 'NairobiL&B event booking dashboard'
@@ -73,30 +73,31 @@ export const projects: Project[] = [
       'AI-powered learning enhancements',
       'Progress tracking'
     ],
-    github: 'https://github.com/Ronaldkim807/ai-lms',
+    github: 'https://github.com/Ronaldkim807',
     live: 'https://ai-lms.vercel.app',
     image: '/projects/ai-lms/dashboard.png',
     alt: 'AI-LMS learning platform dashboard'
   },
   {
-    id: 'portfolio',
+    id: 'portfolio-v2',
     number: '04',
     category: 'WEB',
-    title: 'Portfolio Website',
-    subtitle: 'Personal Portfolio',
-    description: 'Modern, responsive React portfolio built with TypeScript, React Router and custom CSS.',
-    role: 'Web Developer',
-    stack: ['React', 'TypeScript', 'React Router', 'CSS'],
+    title: 'Portfolio V2',
+    subtitle: 'Modern Portfolio Website',
+    description: 'A modern, minimal technical editorial portfolio built with Next.js, TypeScript, and Tailwind CSS. Features scroll progress, WhatsApp integration, and responsive design.',
+    role: 'Full Stack Developer',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vercel'],
     features: [
-      'Responsive design',
-      'CI/CD pipeline',
-      'Automatic deployment',
-      'Deployed on Netlify'
+      'Minimal Technical Editorial design',
+      'Scroll progress indicator',
+      'WhatsApp integration',
+      'Fully responsive',
+      'Deployed on Vercel'
     ],
-    github: 'https://github.com/Ronaldkim807/portfolio',
-    live: 'https://ronaldkimutai.netlify.app/',
-    image: '/projects/portfolio/website.png',
-    alt: 'Portfolio website homepage'
+    github: 'https://github.com/Ronaldkim807/Portfolio-V2',
+    live: 'https://ronaldkimutai.vercel.app',
+    image: '/projects/portfolio-v2/website.png',
+    alt: 'Portfolio V2 website homepage'
   },
   {
     id: 'auto-proto',
@@ -128,7 +129,7 @@ export const projects: Project[] = [
     role: 'Web Developer',
     stack: ['HTML', 'CSS', 'JavaScript'],
     features: ['Responsive design', 'Contact form', 'Gallery', 'Services showcase'],
-    github: 'https://github.com/Ronaldkim807/brillz-motors',
+    github: 'https://github.com/Ronaldkim807',
     live: 'https://brillz-motors.vercel.app',
     image: '/projects/brillz-motors/website.png',
     alt: 'Brillz Motors website homepage'
