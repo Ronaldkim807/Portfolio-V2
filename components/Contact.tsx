@@ -69,20 +69,20 @@ export default function Contact() {
               GitHub
             </a>
             <a
-              href="https://ronaldkimutai.netlify.app/"
+              href="https://ronaldkimutai.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border border-border px-6 py-3 rounded-lg text-secondary hover:text-primary hover:border-primary transition-colors"
             >
               Portfolio
             </a>
-            <a
-              href="/resume.pdf"
+           <a
+            href="/documents/resume.pdf"
               target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 border border-border px-6 py-3 rounded-lg text-secondary hover:text-primary hover:border-primary transition-colors"
-            >
-              Resume
+                rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 border border-border px-6 py-3 rounded-lg text-secondary hover:text-primary hover:border-primary transition-colors"
+             >
+             Resume
             </a>
           </div>
           

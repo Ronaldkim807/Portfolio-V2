@@ -16,8 +16,29 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: 'nairobi-lb',
+    id: 'mpesa-tracker',
     number: '01',
+    category: 'FULL STACK',
+    title: 'M-Pesa Expense Tracker',
+    subtitle: 'Turn your M-Pesa messages into a real budget',
+    description: 'A personal finance app that reads your M-Pesa SMS messages and PDF statements and turns them into a clear picture of where your money actually goes. I built it to solve my own problem of never knowing where my money disappeared to every month.',
+    role: 'Full Stack Developer',
+    stack: ['Next.js', 'TypeScript', 'FastAPI', 'Python', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
+    features: [
+      'Parses M-Pesa SMS and PDF statements automatically',
+      'Auto categorizes spending and learns from your corrections',
+      'Supabase auth with row level security so everyone only sees their own data',
+      'JWT verified on every request',
+      'Dashboard with monthly spending trends'
+    ],
+    github: 'https://github.com/Ronaldkim807/mpesa-tracker',
+    live: 'https://mpesa-tracker-one.vercel.app/login',
+    image: '/projects/mpesa-tracker/dashboard.png',
+    alt: 'M-Pesa Expense Tracker dashboard'
+  },
+  {
+    id: 'nairobi-lb',
+    number: '02',
     category: 'FULL STACK',
     title: 'NairobiL&B',
     subtitle: 'Event Booking System',
@@ -38,7 +59,7 @@ export const projects: Project[] = [
   },
   {
     id: 'taxconnect',
-    number: '02',
+    number: '03',
     category: 'FULL STACK',
     title: 'TaxConnect',
     subtitle: 'Visitor Feedback & Service Tracking System',
@@ -60,7 +81,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ai-lms',
-    number: '03',
+    number: '04',
     category: 'AI',
     title: 'AI-LMS',
     subtitle: 'AI-Powered Learning Management System',
@@ -80,7 +101,7 @@ export const projects: Project[] = [
   },
   {
     id: 'portfolio-v2',
-    number: '04',
+    number: '05',
     category: 'WEB',
     title: 'Portfolio V2',
     subtitle: 'Modern Portfolio Website',
@@ -101,7 +122,7 @@ export const projects: Project[] = [
   },
   {
     id: 'auto-proto',
-    number: '05',
+    number: '06',
     category: 'TOOL',
     title: 'Auto Proto',
     subtitle: 'Prototype Generation Tool',
@@ -121,7 +142,7 @@ export const projects: Project[] = [
   },
   {
     id: 'brillz-motors',
-    number: '06',
+    number: '07',
     category: 'WEB',
     title: 'Brillz Motors',
     subtitle: 'Automotive Website',
@@ -133,5 +154,24 @@ export const projects: Project[] = [
     live: 'https://brillz-motors.vercel.app',
     image: '/projects/brillz-motors/website.png',
     alt: 'Brillz Motors website homepage'
+  },
+  {
+    id: 'security-lab-notes',
+    number: '08',
+    category: 'SECURITY',
+    title: 'Security Lab Notes',
+    subtitle: 'Write-ups from PortSwigger Web Security Academy',
+    description: 'A running collection of notes from labs I solve on PortSwigger\'s Web Security Academy using Burp Suite. Each write-up covers the vulnerability I found, how I found it and how to fix it.',
+    role: 'Security Learner',
+    stack: ['Burp Suite', 'PortSwigger Academy', 'Markdown'],
+    features: [
+      'Vulnerability found and how it was exploited',
+      'Step by step reproduction',
+      'Root cause and fix for each lab'
+    ],
+    github: 'https://github.com/Ronaldkim807/security-lab-notes',
+    live: '',
+    image: '/projects/security-lab-notes/notes.png',
+    alt: 'Security lab notes repository'
   }
 ];

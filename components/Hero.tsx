@@ -34,23 +34,23 @@ export default function Hero() {
                 <div className="text-sm font-medium text-secondary">● Available for work</div>
               </div>
             </div>
-            
+
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
               Ronald Kimutai
             </h1>
-            
+
             <div className="text-2xl md:text-3xl text-secondary mb-6">
               I build software and
               <br />
               make it secure
             </div>
-            
+
             <p className="text-lg text-secondary mb-8 max-w-lg">
-              Full stack developer focused on React, Node.js
+              Full stack developer focused on Python, FastAPI and Next.js
               <br />
-              and keeping things safe on the web.
+              with a growing focus on application security.
             </p>
-            
+
             <div className="flex flex-wrap gap-4 mb-12">
               <Link
                 href="#work"
@@ -80,7 +80,7 @@ export default function Hero() {
                 GitHub
               </a>
             </div>
-            
+
             <div className="technical-label">
               Currently exploring
               <br />
@@ -100,7 +100,7 @@ export default function Hero() {
                 <span className="font-mono text-sm text-accent">● System status</span>
                 <span className="font-mono text-sm text-secondary">v2.0</span>
               </div>
-              
+
               <div className="space-y-6">
                 <div>
                   <div className="flex items-center gap-3 mb-2">
@@ -109,7 +109,7 @@ export default function Hero() {
                   </div>
                   <div className="h-px bg-border" />
                 </div>
-                
+
                 <div>
                   <div className="flex items-center gap-3 mb-2">
                     <span className="font-mono text-accent">02</span>
@@ -117,7 +117,7 @@ export default function Hero() {
                   </div>
                   <div className="h-px bg-border" />
                 </div>
-                
+
                 <div>
                   <div className="flex items-center gap-3 mb-2">
                     <span className="font-mono text-accent">03</span>
@@ -126,7 +126,7 @@ export default function Hero() {
                   <div className="h-px bg-border" />
                 </div>
               </div>
-              
+
               <div className="mt-8 pt-6 border-t border-border">
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-xs text-secondary">Status</span>
